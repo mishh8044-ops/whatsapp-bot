@@ -1,0 +1,6 @@
+selenium
+pywhatkit
+python-telegram-bot==20.0
+Pillow
+webdriver-manager
+pyvirtualdisplay
